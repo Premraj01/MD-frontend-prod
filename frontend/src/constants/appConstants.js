@@ -1,6 +1,7 @@
 // export const BASE_URL = "http://agarwalmotordiary.herokuapp.com";
 export const AppConst = {
-  BASE_URL: process.env.REACT_APP_API_URL || "http://localhost:5001",
+  BASE_URL:
+    process.env.REACT_APP_API_URL || "https://md-backend-prod.onrender.com",
   DEPARTMENT_LIST: [
     "Admin",
     "Central Railway-Sr DSTE",
